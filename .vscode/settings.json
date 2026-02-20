@@ -1,0 +1,14 @@
+{
+    "chat.promptFilesRecommendations": {
+        "iac.principles": true,
+        "iac.specify": true,
+        "iac.plan": true,
+        "iac.tasks": true,
+        "iac.implement": true
+    },
+    "chat.tools.terminal.autoApprove": {
+        ".specify/scripts/bash/": true,
+        ".specify/scripts/powershell/": true
+    }
+}
+
